@@ -18,7 +18,7 @@
 ## 📸 Screenshots
 
 ### 1. Desktop Limpo + Kitty & Fastfetch Personalizado
-![Desktop Principal](./screenshots/desktop.png)
+![Desktop Principal](./screenshots/shot-2026-12-11_00-25-27.png)
 
 ### 2. Streaming de Música Transparente (`ytfzf`) + Visualizador de Áudio (`cava`)
 ![Player e Visualizador](./screenshots/music.png)
@@ -67,7 +67,7 @@ bodhi_linux_modern_rice/
 ├── compton/
 │   └── compton.conf            # Regra de opacidade (vidro fumê) para a Shelf
 ├── screenshots/
-│   ├── desktop.png             # Print principal do desktop
+│   ├── shot-2026-12-11_00-25-27.png             # Print principal do desktop
 │   └── music.png               # Print com ytfzf + cava
 ├── TUTORIAL.md                 # Guia completo passo a passo
 └── README.md                   # Apresentação do projeto
