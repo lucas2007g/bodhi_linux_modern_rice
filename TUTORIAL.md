@@ -83,8 +83,8 @@ Copie o arquivo [`fastfetch/config.jsonc`](./fastfetch/config.jsonc) deste repos
 ## 7. Streaming de Música Transparente (`ytfzf`) + Visualizador (`cava`)
 
 ```bash
-pip install -U yt-dlp
-git clone https://github.com /tmp/ytfzf && cd /tmp/ytfzf && sudo make install doc
+pip install -U "yt-dlp[default]"
+git clone https://github.com/pystardust/ytfzf /tmp/ytfzf && cd /tmp/ytfzf && sudo make install doc
 ```
 
 Adicione ao final do seu `~/.bashrc`:
