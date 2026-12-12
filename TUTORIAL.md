@@ -36,9 +36,18 @@ sudo apt install fastfetch
    ```
 3. Adicione a regra abaixo ao final do arquivo (ou dentro de `opacity-rule`):
    ```text
-   opacity-rule = [
-     "75:window_type = 'dock' && class_g != 'Plank'"
-   ];
+    opacity-rule = [
+           "75:window_type = 'dock' && class_g != 'Plank'",
+    "85:class_g = 'kitty'",
+     "95:class_g = 'Chromium'",
+     "95:class_g = 'Brave-browser'",
+     "95:class_g = 'firefox'",
+     "95:class_g = 'Google-chrome'",
+    "95:class_g = 'Vivaldi-stable'",
+     "95:class_g = 'Midori'",
+     "95:class_g = 'Falkon'" //Deixa os navegadores meio transparentes, tire se não quiser
+   ]
+
    ```
 4. Reinicie o compositor:
    ```bash
