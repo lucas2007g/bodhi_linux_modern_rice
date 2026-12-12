@@ -12,10 +12,11 @@ sudo apt update
 sudo apt install bodhi-theme-moksha-arc-dark moksha-module-compton plank papirus-icon-theme kitty imagemagick cava mpv jq fzf curl git make python3-pip -y
 ```
 
-### Instalação do Fastfetch (via repositório oficial no GitHub)
+### Instalação do Fastfetch 
 ```bash
-wget -O /tmp/fastfetch.deb https://github.com
-sudo apt install /tmp/fastfetch.deb -y
+sudo add-apt-repository ppa:zhangsongcui3371/fastfetch -y
+sudo apt update
+sudo apt install fastfetch
 ```
 
 ---
