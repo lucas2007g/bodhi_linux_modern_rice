@@ -53,7 +53,10 @@ sudo apt install fastfetch
    ```bash
    killall picom && picom --config /etc/compton.conf -b
    ```
-
+5. Se o anterior não fez nada, use esse:
+   ```bash
+   compton --config /etc/compton.conf -b
+   ```
 ---
 
 ## 4. Dock Estilo macOS (Plank)
