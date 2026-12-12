@@ -75,8 +75,7 @@ Copie o arquivo [`kitty/kitty.conf`](./kitty/kitty.conf) deste repositório para
 ---
 
 ## 6. Fastfetch Personalizado com Imagem de Anime
-Copie o arquivo [`fastfetch/config.jsonc`](./fastfetch/config.jsonc) deste repositório para `fastfetch --gen-config
-nano ~/.config/fastfetch/config.jsonc
+Copie o arquivo [`fastfetch/config.jsonc`](./fastfetch/config.jsonc) deste repositório para `fastfetch --gen-config && nano ~/.config/fastfetch/config.jsonc
 ` e salve sua imagem em `~/Imagens/anime.png`.
 
 ---
