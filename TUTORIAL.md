@@ -69,6 +69,7 @@ sudo apt install fastfetch
 ---
 
 ## 5. Terminal Kitty (Paleta Tokyo Night + Transparência)
+Crie o arquivo de configuração `mkdir -p ~/.config/kitty`
 Copie o arquivo [`kitty/kitty.conf`](./kitty/kitty.conf) deste repositório para `~/.config/kitty/kitty.conf`, defina o Kitty como terminal padrão em **Aplicativos Padrão** e crie o atalho `Ctrl + Alt + T` em **Entrada > Atalhos de Teclado**.
 
 ---
